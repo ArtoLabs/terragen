@@ -1,0 +1,33 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "Terragen",
+	"Description": "Turns folders of your own meshes, textures and materials into complete spherical planets.",
+	"Category": "World Building",
+	"CreatedBy": "ArtoLabs",
+	"CreatedByURL": "https://github.com/ArtoLabs/terragen",
+	"DocsURL": "https://github.com/ArtoLabs/terragen",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "TerragenRuntime",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "TerragenGenerator",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "TerragenEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
